@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T05:20:26.398Z",
+    "generatedAt": "2026-12-09T18:00:34.922Z",
     "baseUrl": "https://vault.root-space.eu",
     "targetUser": "oelna",
-    "total": 89
+    "total": 91
   },
   "vods": [
     {
@@ -5961,6 +5961,140 @@
         }
       ],
       "filesFetchedAt": "2026-11-27T18:59:57.167Z"
+    },
+    {
+      "id": "805668422001238505",
+      "title": "HSMA WS26/27 HTML Stunde 8 * Website Restauration *",
+      "channel": "oelna81",
+      "created_at": "1796388286",
+      "duration_seconds": "12816",
+      "twitch_id": "2948854499",
+      "files": [
+        {
+          "fileId": "mR1rU5-CPo8BxdmWwT.tl6MregOa7ER",
+          "fileName": "hsma-ws26-27-html-stunde-8-website-restauration.1920x1080x30.mp4",
+          "fileSizeRaw": 1430645673,
+          "fileSize": "1.43 GB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805668422001238505/2948854499-0.1920x1080x30.mp4?versionId=mR1rU5-CPo8BxdmWwT.tl6MregOa7ER&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU2Njg0MjIwMDEyMzg1MDUvMjk0ODg1NDQ5OS0wLjE5MjB4MTA4MHgzMC5tcDQiLCJ2ZXJzaW9uSWQiOiJtUjFyVTUtQ1BvOEJ4ZG1Xd1QudGw2TXJlZ09hN0VSIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTgtd2Vic2l0ZS1yZXN0YXVyYXRpb24uMTkyMHgxMDgweDMwLm1wNCJ9LCJleHAiOjE3OTY4ODI0MzQsImlhdCI6MTc5NjgzOTIzNCwibmJmIjoxNzk2ODM5MjI0fQ.DvyZslU2-HXvRXc-5XZWC7FHepECNN_67Qlud-OFFOo",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "bit_rate": "723420",
+            "duration": "12816.300333",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "frame_rate": 30
+          }
+        },
+        {
+          "fileId": "kvKPx4PQTPfGumUkttUAUGKdchr6IMm",
+          "fileName": "hsma-ws26-27-html-stunde-8-website-restauration.animated-thumb.jpg",
+          "fileSizeRaw": 48276,
+          "fileSize": "48.28 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805668422001238505/2948854499.animated_thumb.jpg?versionId=kvKPx4PQTPfGumUkttUAUGKdchr6IMm&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU2Njg0MjIwMDEyMzg1MDUvMjk0ODg1NDQ5OS5hbmltYXRlZF90aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJrdktQeDRQUVRQZkd1bVVrdHRVQVVHS2RjaHI2SU1tIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTgtd2Vic2l0ZS1yZXN0YXVyYXRpb24uYW5pbWF0ZWQtdGh1bWIuanBnIn0sImV4cCI6MTc5Njg4MjQzNCwiaWF0IjoxNzk2ODM5MjM0LCJuYmYiOjE3OTY4MzkyMjR9.KGypXNAc1Ij8890HDLnuCA6lY0PyEGFiDC6RYOjJDoM",
+          "metadata": {
+            "width": 320,
+            "height": 1800,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        },
+        {
+          "fileId": "xU7gEvuKIvTr5VATAJI.wj6vejaNlAa",
+          "fileName": "hsma-ws26-27-html-stunde-8-website-restauration.chat.json",
+          "fileSizeRaw": 3438,
+          "fileSize": "3.44 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805668422001238505/2948854499.chat.json?versionId=xU7gEvuKIvTr5VATAJI.wj6vejaNlAa&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU2Njg0MjIwMDEyMzg1MDUvMjk0ODg1NDQ5OS5jaGF0Lmpzb24iLCJ2ZXJzaW9uSWQiOiJ4VTdnRXZ1S0l2VHI1VkFUQUpJLndqNnZlamFObEFhIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTgtd2Vic2l0ZS1yZXN0YXVyYXRpb24uY2hhdC5qc29uIn0sImV4cCI6MTc5Njg4MjQzNCwiaWF0IjoxNzk2ODM5MjM0LCJuYmYiOjE3OTY4MzkyMjR9.BPz0dXJ1hxeeDBs5G9JdFsRvFQuhf8TddOMVkQ_9SkY"
+        },
+        {
+          "fileId": "clGp.8dzluODdjsD5HFof2voFkXJ3yg",
+          "fileName": "hsma-ws26-27-html-stunde-8-website-restauration.info.json",
+          "fileSizeRaw": 678,
+          "fileSize": "678.00 B",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805668422001238505/2948854499.info.json?versionId=clGp.8dzluODdjsD5HFof2voFkXJ3yg&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU2Njg0MjIwMDEyMzg1MDUvMjk0ODg1NDQ5OS5pbmZvLmpzb24iLCJ2ZXJzaW9uSWQiOiJjbEdwLjhkemx1T0RkanNENUhGb2Yydm9Ga1hKM3lnIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTgtd2Vic2l0ZS1yZXN0YXVyYXRpb24uaW5mby5qc29uIn0sImV4cCI6MTc5Njg4MjQzNCwiaWF0IjoxNzk2ODM5MjM0LCJuYmYiOjE3OTY4MzkyMjR9.WHfopQdEA_H86CGOJK-Eg45eDvBB4wUmtllAd4hbAQc"
+        },
+        {
+          "fileId": "LhjlFG12pK9Hdv0RvS00sV3GXZ2OVPK",
+          "fileName": "hsma-ws26-27-html-stunde-8-website-restauration.thumb.jpg",
+          "fileSizeRaw": 244024,
+          "fileSize": "244.02 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805668422001238505/2948854499.thumb.jpg?versionId=LhjlFG12pK9Hdv0RvS00sV3GXZ2OVPK&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU2Njg0MjIwMDEyMzg1MDUvMjk0ODg1NDQ5OS50aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJMaGpsRkcxMnBLOUhkdjBSdlMwMHNWM0dYWjJPVlBLIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTgtd2Vic2l0ZS1yZXN0YXVyYXRpb24udGh1bWIuanBnIn0sImV4cCI6MTc5Njg4MjQzNCwiaWF0IjoxNzk2ODM5MjM0LCJuYmYiOjE3OTY4MzkyMjR9.YBH7w7SDilvgFFdGTf9Qeeq8zKkJatedYs-hOdYvmGM",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        }
+      ],
+      "filesFetchedAt": "2026-12-09T18:00:34.817Z"
+    },
+    {
+      "id": "805567825062088420",
+      "title": "HSMA WS26/27 GCT2 Stunde 8 * Band Website *",
+      "channel": "oelna81",
+      "created_at": "1796371352",
+      "duration_seconds": "5771",
+      "twitch_id": "2948742328",
+      "files": [
+        {
+          "fileId": "ORTV7sQzSyQm85Rgh1De7NMPKVHwIpE",
+          "fileName": "hsma-ws26-27-gct2-stunde-8-band-website.1920x1080x30.mp4",
+          "fileSizeRaw": 657616345,
+          "fileSize": "657.62 MB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805567825062088420/2948742328-0.1920x1080x30.mp4?versionId=ORTV7sQzSyQm85Rgh1De7NMPKVHwIpE&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU1Njc4MjUwNjIwODg0MjAvMjk0ODc0MjMyOC0wLjE5MjB4MTA4MHgzMC5tcDQiLCJ2ZXJzaW9uSWQiOiJPUlRWN3NRelN5UW04NVJnaDFEZTdOTVBLVkh3SXBFIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTgtYmFuZC13ZWJzaXRlLjE5MjB4MTA4MHgzMC5tcDQifSwiZXhwIjoxNzk2ODgyNDM0LCJpYXQiOjE3OTY4MzkyMzQsIm5iZiI6MTc5NjgzOTIyNH0.Izhx4IIc0MMqCFQJwu8Np17X1zEON0ZvS-LduGvKHrs",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "bit_rate": "742058",
+            "duration": "5771.099333",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "frame_rate": 30
+          }
+        },
+        {
+          "fileId": "-slWF5F93pS6ZvDdqRrr7.RopqycEaN",
+          "fileName": "hsma-ws26-27-gct2-stunde-8-band-website.animated-thumb.jpg",
+          "fileSizeRaw": 47925,
+          "fileSize": "47.93 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805567825062088420/2948742328.animated_thumb.jpg?versionId=-slWF5F93pS6ZvDdqRrr7.RopqycEaN&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU1Njc4MjUwNjIwODg0MjAvMjk0ODc0MjMyOC5hbmltYXRlZF90aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiItc2xXRjVGOTNwUzZadkRkcVJycjcuUm9wcXljRWFOIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTgtYmFuZC13ZWJzaXRlLmFuaW1hdGVkLXRodW1iLmpwZyJ9LCJleHAiOjE3OTY4ODI0MzQsImlhdCI6MTc5NjgzOTIzNCwibmJmIjoxNzk2ODM5MjI0fQ.O6CrcjmL29v390fWqMYFndDgOVzfNU3DA1XS3A4SocU",
+          "metadata": {
+            "width": 320,
+            "height": 1800,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        },
+        {
+          "fileId": "DYWZcU9RWlDFBIhYtQGWoqBQ-LYW07p",
+          "fileName": "hsma-ws26-27-gct2-stunde-8-band-website.chat.json",
+          "fileSizeRaw": 9388,
+          "fileSize": "9.39 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805567825062088420/2948742328.chat.json?versionId=DYWZcU9RWlDFBIhYtQGWoqBQ-LYW07p&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU1Njc4MjUwNjIwODg0MjAvMjk0ODc0MjMyOC5jaGF0Lmpzb24iLCJ2ZXJzaW9uSWQiOiJEWVdaY1U5UldsREZCSWhZdFFHV29xQlEtTFlXMDdwIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTgtYmFuZC13ZWJzaXRlLmNoYXQuanNvbiJ9LCJleHAiOjE3OTY4ODI0MzQsImlhdCI6MTc5NjgzOTIzNCwibmJmIjoxNzk2ODM5MjI0fQ.8X2Vx-Qv89j2RCByyvnmXGGpf-A2usOPd-ng95I-ym0"
+        },
+        {
+          "fileId": "h-KNWm9762zKztAaPP1YclfUQ1Wksty",
+          "fileName": "hsma-ws26-27-gct2-stunde-8-band-website.info.json",
+          "fileSizeRaw": 669,
+          "fileSize": "669.00 B",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805567825062088420/2948742328.info.json?versionId=h-KNWm9762zKztAaPP1YclfUQ1Wksty&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU1Njc4MjUwNjIwODg0MjAvMjk0ODc0MjMyOC5pbmZvLmpzb24iLCJ2ZXJzaW9uSWQiOiJoLUtOV205NzYyekt6dEFhUFAxWWNsZlVRMVdrc3R5IiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTgtYmFuZC13ZWJzaXRlLmluZm8uanNvbiJ9LCJleHAiOjE3OTY4ODI0MzQsImlhdCI6MTc5NjgzOTIzNCwibmJmIjoxNzk2ODM5MjI0fQ.5ccek1vYUiw139-7haTvEw4t_mNFTUrTfuzOtku_GQU"
+        },
+        {
+          "fileId": "F-XhmFdpKrL1zQ9frWD-OBcV9Fu5nQk",
+          "fileName": "hsma-ws26-27-gct2-stunde-8-band-website.thumb.jpg",
+          "fileSizeRaw": 239834,
+          "fileSize": "239.83 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/805567825062088420/2948742328.thumb.jpg?versionId=F-XhmFdpKrL1zQ9frWD-OBcV9Fu5nQk&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDU1Njc4MjUwNjIwODg0MjAvMjk0ODc0MjMyOC50aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJGLVhobUZkcEtyTDF6UTlmcldELU9CY1Y5RnU1blFrIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTgtYmFuZC13ZWJzaXRlLnRodW1iLmpwZyJ9LCJleHAiOjE3OTY4ODI0MzQsImlhdCI6MTc5NjgzOTIzNCwibmJmIjoxNzk2ODM5MjI0fQ.w4acO8UfHka0ta7AsWbbhiosPmAk4qWnDzEYXzNhdeI",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        }
+      ],
+      "filesFetchedAt": "2026-12-09T18:00:34.922Z"
     }
   ]
 }
