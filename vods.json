@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T19:52:10.483Z",
+    "generatedAt": "2026-12-11T21:02:29.521Z",
     "baseUrl": "https://vault.root-space.eu",
     "targetUser": "oelna",
-    "total": 91
+    "total": 93
   },
   "vods": [
     {
@@ -6095,6 +6095,140 @@
         }
       ],
       "filesFetchedAt": "2026-12-09T18:00:34.922Z"
+    },
+    {
+      "id": "808197271984829275",
+      "title": "HSMA WS26/27 HTML Stunde 9 * archive diving *",
+      "channel": "oelna81",
+      "created_at": "1796992734",
+      "duration_seconds": "11293",
+      "twitch_id": "2955572473",
+      "files": [
+        {
+          "fileId": "q..GuUYQ6jtbAC0xYaJQEl2pUnnyNsv",
+          "fileName": "hsma-ws26-27-html-stunde-9-archive-diving.1920x1080x30.mp4",
+          "fileSizeRaw": 1446588698,
+          "fileSize": "1.45 GB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808197271984829275/2955572473-0.1920x1080x30.mp4?versionId=q..GuUYQ6jtbAC0xYaJQEl2pUnnyNsv&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxOTcyNzE5ODQ4MjkyNzUvMjk1NTU3MjQ3My0wLjE5MjB4MTA4MHgzMC5tcDQiLCJ2ZXJzaW9uSWQiOiJxLi5HdVVZUTZqdGJBQzB4WWFKUUVsMnBVbm55TnN2IiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTktYXJjaGl2ZS1kaXZpbmcuMTkyMHgxMDgweDMwLm1wNCJ9LCJleHAiOjE3OTcwNjYxNDksImlhdCI6MTc5NzAyMjk0OSwibmJmIjoxNzk3MDIyOTM5fQ.W-LgOra86vmJnSjjhK8fW2L5a3s0Fbeou3maA-qL6gQ",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "bit_rate": "854743",
+            "duration": "11293.433333",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "frame_rate": 30
+          }
+        },
+        {
+          "fileId": "y9eVsUBi6rXxOKtSJcTHuKCFu7xUrPj",
+          "fileName": "hsma-ws26-27-html-stunde-9-archive-diving.animated-thumb.jpg",
+          "fileSizeRaw": 49303,
+          "fileSize": "49.30 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808197271984829275/2955572473.animated_thumb.jpg?versionId=y9eVsUBi6rXxOKtSJcTHuKCFu7xUrPj&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxOTcyNzE5ODQ4MjkyNzUvMjk1NTU3MjQ3My5hbmltYXRlZF90aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJ5OWVWc1VCaTZyWHhPS3RTSmNUSHVLQ0Z1N3hVclBqIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTktYXJjaGl2ZS1kaXZpbmcuYW5pbWF0ZWQtdGh1bWIuanBnIn0sImV4cCI6MTc5NzA2NjE0OSwiaWF0IjoxNzk3MDIyOTQ5LCJuYmYiOjE3OTcwMjI5Mzl9.vEb1MfDYbaTC5qx1QAKEjT_z0ejfIVhx6WZ8InUykkw",
+          "metadata": {
+            "width": 320,
+            "height": 1800,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        },
+        {
+          "fileId": "4AHbMMKtNc.jpZsSkZraM35AcL9pACf",
+          "fileName": "hsma-ws26-27-html-stunde-9-archive-diving.chat.json",
+          "fileSizeRaw": 2456,
+          "fileSize": "2.46 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808197271984829275/2955572473.chat.json?versionId=4AHbMMKtNc.jpZsSkZraM35AcL9pACf&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxOTcyNzE5ODQ4MjkyNzUvMjk1NTU3MjQ3My5jaGF0Lmpzb24iLCJ2ZXJzaW9uSWQiOiI0QUhiTU1LdE5jLmpwWnNTa1pyYU0zNUFjTDlwQUNmIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTktYXJjaGl2ZS1kaXZpbmcuY2hhdC5qc29uIn0sImV4cCI6MTc5NzA2NjE0OSwiaWF0IjoxNzk3MDIyOTQ5LCJuYmYiOjE3OTcwMjI5Mzl9.IoBLHglqohluTb8YqPORFeapQMVd61dD0oFbm_THHds"
+        },
+        {
+          "fileId": "cQvqTADoYyspymntoGzQLaxut3mUByq",
+          "fileName": "hsma-ws26-27-html-stunde-9-archive-diving.info.json",
+          "fileSizeRaw": 671,
+          "fileSize": "671.00 B",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808197271984829275/2955572473.info.json?versionId=cQvqTADoYyspymntoGzQLaxut3mUByq&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxOTcyNzE5ODQ4MjkyNzUvMjk1NTU3MjQ3My5pbmZvLmpzb24iLCJ2ZXJzaW9uSWQiOiJjUXZxVEFEb1l5c3B5bW50b0d6UUxheHV0M21VQnlxIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTktYXJjaGl2ZS1kaXZpbmcuaW5mby5qc29uIn0sImV4cCI6MTc5NzA2NjE0OSwiaWF0IjoxNzk3MDIyOTQ5LCJuYmYiOjE3OTcwMjI5Mzl9.r_xDIo19ovZgdZ0RawVL3bZsjAzwkBa4Iufr7Er1Tnk"
+        },
+        {
+          "fileId": "GdZCWQ8vqG4LqiZ-.WNijiIWf7hr8Zs",
+          "fileName": "hsma-ws26-27-html-stunde-9-archive-diving.thumb.jpg",
+          "fileSizeRaw": 232233,
+          "fileSize": "232.23 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808197271984829275/2955572473.thumb.jpg?versionId=GdZCWQ8vqG4LqiZ-.WNijiIWf7hr8Zs&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxOTcyNzE5ODQ4MjkyNzUvMjk1NTU3MjQ3My50aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJHZFpDV1E4dnFHNExxaVotLldOaWppSVdmN2hyOFpzIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTktYXJjaGl2ZS1kaXZpbmcudGh1bWIuanBnIn0sImV4cCI6MTc5NzA2NjE0OSwiaWF0IjoxNzk3MDIyOTQ5LCJuYmYiOjE3OTcwMjI5Mzl9.cy0id4xJmtMYmrNJVcKaVLX1houHI0uJVSfgo8uhYyg",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        }
+      ],
+      "filesFetchedAt": "2026-12-11T21:02:29.421Z"
+    },
+    {
+      "id": "808104213489743262",
+      "title": "HSMA WS26/27 GCT2 Stunde 9 * Band Website encore *",
+      "channel": "oelna81",
+      "created_at": "1796976055",
+      "duration_seconds": "5787",
+      "twitch_id": "2955465031",
+      "files": [
+        {
+          "fileId": "uCDaMwReIW4GHE68PuPC2kj.YtUjDwH",
+          "fileName": "hsma-ws26-27-gct2-stunde-9-band-website-encore.1920x1080x30.mp4",
+          "fileSizeRaw": 758988602,
+          "fileSize": "758.99 MB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808104213489743262/2955465031-0.1920x1080x30.mp4?versionId=uCDaMwReIW4GHE68PuPC2kj.YtUjDwH&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxMDQyMTM0ODk3NDMyNjIvMjk1NTQ2NTAzMS0wLjE5MjB4MTA4MHgzMC5tcDQiLCJ2ZXJzaW9uSWQiOiJ1Q0RhTXdSZUlXNEdIRTY4UHVQQzJrai5ZdFVqRHdIIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTktYmFuZC13ZWJzaXRlLWVuY29yZS4xOTIweDEwODB4MzAubXA0In0sImV4cCI6MTc5NzA2NjE0OSwiaWF0IjoxNzk3MDIyOTQ5LCJuYmYiOjE3OTcwMjI5Mzl9.XuFqY7AEBcnMcxacJGGFrZtIZDvfq9gjfzGDfvuPB6U",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "bit_rate": "879167",
+            "duration": "5787.433333",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "frame_rate": 30
+          }
+        },
+        {
+          "fileId": "PE4Y1u-shnhpyAgLoGX3SafxgZdJc1X",
+          "fileName": "hsma-ws26-27-gct2-stunde-9-band-website-encore.animated-thumb.jpg",
+          "fileSizeRaw": 53704,
+          "fileSize": "53.70 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808104213489743262/2955465031.animated_thumb.jpg?versionId=PE4Y1u-shnhpyAgLoGX3SafxgZdJc1X&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxMDQyMTM0ODk3NDMyNjIvMjk1NTQ2NTAzMS5hbmltYXRlZF90aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJQRTRZMXUtc2huaHB5QWdMb0dYM1NhZnhnWmRKYzFYIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTktYmFuZC13ZWJzaXRlLWVuY29yZS5hbmltYXRlZC10aHVtYi5qcGcifSwiZXhwIjoxNzk3MDY2MTQ5LCJpYXQiOjE3OTcwMjI5NDksIm5iZiI6MTc5NzAyMjkzOX0.SSW9Dgm_8A9TGFKY28rn7BP0CLJMki351RpM0CF_yHo",
+          "metadata": {
+            "width": 320,
+            "height": 1800,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        },
+        {
+          "fileId": "S-kAmCxaVDols4QSbgtmEKKA0C5Q9T1",
+          "fileName": "hsma-ws26-27-gct2-stunde-9-band-website-encore.chat.json",
+          "fileSizeRaw": 13078,
+          "fileSize": "13.08 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808104213489743262/2955465031.chat.json?versionId=S-kAmCxaVDols4QSbgtmEKKA0C5Q9T1&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxMDQyMTM0ODk3NDMyNjIvMjk1NTQ2NTAzMS5jaGF0Lmpzb24iLCJ2ZXJzaW9uSWQiOiJTLWtBbUN4YVZEb2xzNFFTYmd0bUVLS0EwQzVROVQxIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTktYmFuZC13ZWJzaXRlLWVuY29yZS5jaGF0Lmpzb24ifSwiZXhwIjoxNzk3MDY2MTQ5LCJpYXQiOjE3OTcwMjI5NDksIm5iZiI6MTc5NzAyMjkzOX0.snZdRLIVCXTaNKgGRIbhPkiCiRoRY2cMZXq4HjXMC8g"
+        },
+        {
+          "fileId": "QjBhwp.XRg593OT.eg-aGRm7JMnyuxR",
+          "fileName": "hsma-ws26-27-gct2-stunde-9-band-website-encore.info.json",
+          "fileSizeRaw": 675,
+          "fileSize": "675.00 B",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808104213489743262/2955465031.info.json?versionId=QjBhwp.XRg593OT.eg-aGRm7JMnyuxR&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxMDQyMTM0ODk3NDMyNjIvMjk1NTQ2NTAzMS5pbmZvLmpzb24iLCJ2ZXJzaW9uSWQiOiJRakJod3AuWFJnNTkzT1QuZWctYUdSbTdKTW55dXhSIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTktYmFuZC13ZWJzaXRlLWVuY29yZS5pbmZvLmpzb24ifSwiZXhwIjoxNzk3MDY2MTQ5LCJpYXQiOjE3OTcwMjI5NDksIm5iZiI6MTc5NzAyMjkzOX0.iGtIrxHY6RwSChtxcuZTBsiKcYPL7XGOaU1lLY2A_BA"
+        },
+        {
+          "fileId": "1Z2zIi.r-NHjopoU8ExBQIq7dglmKoC",
+          "fileName": "hsma-ws26-27-gct2-stunde-9-band-website-encore.thumb.jpg",
+          "fileSizeRaw": 199661,
+          "fileSize": "199.66 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/808104213489743262/2955465031.thumb.jpg?versionId=1Z2zIi.r-NHjopoU8ExBQIq7dglmKoC&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MDgxMDQyMTM0ODk3NDMyNjIvMjk1NTQ2NTAzMS50aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiIxWjJ6SWkuci1OSGpvcG9VOEV4QlFJcTdkZ2xtS29DIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTktYmFuZC13ZWJzaXRlLWVuY29yZS50aHVtYi5qcGcifSwiZXhwIjoxNzk3MDY2MTQ5LCJpYXQiOjE3OTcwMjI5NDksIm5iZiI6MTc5NzAyMjkzOX0.Fprku0IXjJwJUQzhJIEBf8PC8p32-197bIO_6m8O1nE",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        }
+      ],
+      "filesFetchedAt": "2026-12-11T21:02:29.520Z"
     }
   ]
 }
