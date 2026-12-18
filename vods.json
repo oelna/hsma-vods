@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T11:03:19.010Z",
+    "generatedAt": "2026-12-18T10:38:34.402Z",
     "baseUrl": "https://vault.root-space.eu",
     "targetUser": "oelna",
-    "total": 93
+    "total": 94
   },
   "vods": [
     {
@@ -6229,6 +6229,73 @@
         }
       ],
       "filesFetchedAt": "2026-12-11T21:02:29.520Z"
+    },
+    {
+      "id": "810641087226321782",
+      "title": "HSMA WS26/27 GCT2 Stunde 10 * flexbox *",
+      "channel": "oelna81",
+      "created_at": "1797580819",
+      "duration_seconds": "5864",
+      "twitch_id": "2961950093",
+      "files": [
+        {
+          "fileId": "a-KTTRWj-fHLg-bVllPhw.VsAV87TxA",
+          "fileName": "hsma-ws26-27-gct2-stunde-10-flexbox.1920x1080x30.mp4",
+          "fileSizeRaw": 633964400,
+          "fileSize": "633.96 MB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810641087226321782/2961950093-0.1920x1080x30.mp4?versionId=a-KTTRWj-fHLg-bVllPhw.VsAV87TxA&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA2NDEwODcyMjYzMjE3ODIvMjk2MTk1MDA5My0wLjE5MjB4MTA4MHgzMC5tcDQiLCJ2ZXJzaW9uSWQiOiJhLUtUVFJXai1mSExnLWJWbGxQaHcuVnNBVjg3VHhBIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTEwLWZsZXhib3guMTkyMHgxMDgweDMwLm1wNCJ9LCJleHAiOjE3OTc2MzM1MTQsImlhdCI6MTc5NzU5MDMxNCwibmJmIjoxNzk3NTkwMzA0fQ.l4hDrCPLd935PydvkctxszlkkqizeXkC48jpnyT01As",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "bit_rate": "694809",
+            "duration": "5864.633333",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "frame_rate": 30
+          }
+        },
+        {
+          "fileId": "JeQsf-LQeBkXjPnQEhcg91.HTro3JLb",
+          "fileName": "hsma-ws26-27-gct2-stunde-10-flexbox.animated-thumb.jpg",
+          "fileSizeRaw": 46158,
+          "fileSize": "46.16 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810641087226321782/2961950093.animated_thumb.jpg?versionId=JeQsf-LQeBkXjPnQEhcg91.HTro3JLb&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA2NDEwODcyMjYzMjE3ODIvMjk2MTk1MDA5My5hbmltYXRlZF90aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJKZVFzZi1MUWVCa1hqUG5RRWhjZzkxLkhUcm8zSkxiIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTEwLWZsZXhib3guYW5pbWF0ZWQtdGh1bWIuanBnIn0sImV4cCI6MTc5NzYzMzUxNCwiaWF0IjoxNzk3NTkwMzE0LCJuYmYiOjE3OTc1OTAzMDR9.nWyxUb-mkRm9ZOx1Mumdg0yGJrwZoJngH_ZuhVBW1hw",
+          "metadata": {
+            "width": 320,
+            "height": 1800,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        },
+        {
+          "fileId": "Qwv50u4hPCqS3EIPOmIxKNpO0QhELN7",
+          "fileName": "hsma-ws26-27-gct2-stunde-10-flexbox.chat.json",
+          "fileSizeRaw": 6946,
+          "fileSize": "6.95 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810641087226321782/2961950093.chat.json?versionId=Qwv50u4hPCqS3EIPOmIxKNpO0QhELN7&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA2NDEwODcyMjYzMjE3ODIvMjk2MTk1MDA5My5jaGF0Lmpzb24iLCJ2ZXJzaW9uSWQiOiJRd3Y1MHU0aFBDcVMzRUlQT21JeEtOcE8wUWhFTE43IiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTEwLWZsZXhib3guY2hhdC5qc29uIn0sImV4cCI6MTc5NzYzMzUxNCwiaWF0IjoxNzk3NTkwMzE0LCJuYmYiOjE3OTc1OTAzMDR9.YA9_7aqkOuAUp8UfEZ7l3aXd5ZQf_655xotYmzP_lLo"
+        },
+        {
+          "fileId": "6CywthqN9mMvuQg6y1dYgDWvbix8oql",
+          "fileName": "hsma-ws26-27-gct2-stunde-10-flexbox.info.json",
+          "fileSizeRaw": 664,
+          "fileSize": "664.00 B",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810641087226321782/2961950093.info.json?versionId=6CywthqN9mMvuQg6y1dYgDWvbix8oql&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA2NDEwODcyMjYzMjE3ODIvMjk2MTk1MDA5My5pbmZvLmpzb24iLCJ2ZXJzaW9uSWQiOiI2Q3l3dGhxTjltTXZ1UWc2eTFkWWdEV3ZiaXg4b3FsIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTEwLWZsZXhib3guaW5mby5qc29uIn0sImV4cCI6MTc5NzYzMzUxNCwiaWF0IjoxNzk3NTkwMzE0LCJuYmYiOjE3OTc1OTAzMDR9.Ku0XCNyms-femTEkltMNwuB6YA5TxfJHt86OtZlYfco"
+        },
+        {
+          "fileId": "nM0Hp0RELr6Co.4XcMkmmWTuGhE0KS0",
+          "fileName": "hsma-ws26-27-gct2-stunde-10-flexbox.thumb.jpg",
+          "fileSizeRaw": 149381,
+          "fileSize": "149.38 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810641087226321782/2961950093.thumb.jpg?versionId=nM0Hp0RELr6Co.4XcMkmmWTuGhE0KS0&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA2NDEwODcyMjYzMjE3ODIvMjk2MTk1MDA5My50aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJuTTBIcDBSRUxyNkNvLjRYY01rbW1XVHVHaEUwS1MwIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWdjdDItc3R1bmRlLTEwLWZsZXhib3gudGh1bWIuanBnIn0sImV4cCI6MTc5NzYzMzUxNCwiaWF0IjoxNzk3NTkwMzE0LCJuYmYiOjE3OTc1OTAzMDR9.E2K_r-5dAcS9aqvFhRugEBw32fKzfA9TBwUV40LER_c",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        }
+      ],
+      "filesFetchedAt": "2026-12-18T10:38:34.401Z"
     }
   ]
 }
