@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T15:46:50.868Z",
+    "generatedAt": "2026-12-18T19:58:16.806Z",
     "baseUrl": "https://vault.root-space.eu",
     "targetUser": "oelna",
-    "total": 94
+    "total": 95
   },
   "vods": [
     {
@@ -6296,6 +6296,73 @@
         }
       ],
       "filesFetchedAt": "2026-12-18T10:38:34.401Z"
+    },
+    {
+      "id": "810737185093720317",
+      "title": "HSMA WS26/27 HTML Stunde 10 * XMAS *",
+      "channel": "oelna81",
+      "created_at": "1797597866",
+      "duration_seconds": "11692",
+      "twitch_id": "2962061060",
+      "files": [
+        {
+          "fileId": "XeNPT.4lElUXrYd.c3j-SX7oL5MXByU",
+          "fileName": "hsma-ws26-27-html-stunde-10-xmas.1920x1080x30.mp4",
+          "fileSizeRaw": 1399582124,
+          "fileSize": "1.40 GB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810737185093720317/2962061060-0.1920x1080x30.mp4?versionId=XeNPT.4lElUXrYd.c3j-SX7oL5MXByU&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA3MzcxODUwOTM3MjAzMTcvMjk2MjA2MTA2MC0wLjE5MjB4MTA4MHgzMC5tcDQiLCJ2ZXJzaW9uSWQiOiJYZU5QVC40bEVsVVhyWWQuYzNqLVNYN29MNU1YQnlVIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTEwLXhtYXMuMTkyMHgxMDgweDMwLm1wNCJ9LCJleHAiOjE3OTc2NjcwOTYsImlhdCI6MTc5NzYyMzg5NiwibmJmIjoxNzk3NjIzODg2fQ.4Ib6hEsVlJKeyqh40NPpwHJ9XOPke2r09hmy8KjdlUE",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "bit_rate": "787587",
+            "duration": "11692.932333",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "frame_rate": 30
+          }
+        },
+        {
+          "fileId": "mGxJxwpBTBmoEf9dSz.JU1UkcrGNycK",
+          "fileName": "hsma-ws26-27-html-stunde-10-xmas.animated-thumb.jpg",
+          "fileSizeRaw": 50269,
+          "fileSize": "50.27 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810737185093720317/2962061060.animated_thumb.jpg?versionId=mGxJxwpBTBmoEf9dSz.JU1UkcrGNycK&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA3MzcxODUwOTM3MjAzMTcvMjk2MjA2MTA2MC5hbmltYXRlZF90aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJtR3hKeHdwQlRCbW9FZjlkU3ouSlUxVWtjckdOeWNLIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTEwLXhtYXMuYW5pbWF0ZWQtdGh1bWIuanBnIn0sImV4cCI6MTc5NzY2NzA5NiwiaWF0IjoxNzk3NjIzODk2LCJuYmYiOjE3OTc2MjM4ODZ9.9HEuXpJoS_mFAtOeOguFvPLvGy53tP7M_-eyXMZh1Zs",
+          "metadata": {
+            "width": 320,
+            "height": 1800,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        },
+        {
+          "fileId": "aTDpTkls7MzSDeOCevr3dkTshMTYfyD",
+          "fileName": "hsma-ws26-27-html-stunde-10-xmas.chat.json",
+          "fileSizeRaw": 3506,
+          "fileSize": "3.51 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810737185093720317/2962061060.chat.json?versionId=aTDpTkls7MzSDeOCevr3dkTshMTYfyD&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA3MzcxODUwOTM3MjAzMTcvMjk2MjA2MTA2MC5jaGF0Lmpzb24iLCJ2ZXJzaW9uSWQiOiJhVERwVGtsczdNelNEZU9DZXZyM2RrVHNoTVRZZnlEIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTEwLXhtYXMuY2hhdC5qc29uIn0sImV4cCI6MTc5NzY2NzA5NiwiaWF0IjoxNzk3NjIzODk2LCJuYmYiOjE3OTc2MjM4ODZ9.wJZh0fC3QxToOwz-QAIQdNJyx7d8hxliVwj1wRBWSIc"
+        },
+        {
+          "fileId": "H95G-8E4Ct6d76xiTmGMJJ6Utfcyjuu",
+          "fileName": "hsma-ws26-27-html-stunde-10-xmas.info.json",
+          "fileSizeRaw": 662,
+          "fileSize": "662.00 B",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810737185093720317/2962061060.info.json?versionId=H95G-8E4Ct6d76xiTmGMJJ6Utfcyjuu&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA3MzcxODUwOTM3MjAzMTcvMjk2MjA2MTA2MC5pbmZvLmpzb24iLCJ2ZXJzaW9uSWQiOiJIOTVHLThFNEN0NmQ3NnhpVG1HTUpKNlV0ZmN5anV1IiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTEwLXhtYXMuaW5mby5qc29uIn0sImV4cCI6MTc5NzY2NzA5NiwiaWF0IjoxNzk3NjIzODk2LCJuYmYiOjE3OTc2MjM4ODZ9.cK2PAjciOxIwdjs8s_dOpCHqdxzwhGqhJViW3RFn_u8"
+        },
+        {
+          "fileId": "l-OvQ.uiFpRbzDe2OZuIfBPS5ygWc.f",
+          "fileName": "hsma-ws26-27-html-stunde-10-xmas.thumb.jpg",
+          "fileSizeRaw": 235666,
+          "fileSize": "235.67 KB",
+          "downloadUrl": "https://download.root-space.eu/502725322172484797/twitch_vod/810737185093720317/2962061060.thumb.jpg?versionId=l-OvQ.uiFpRbzDe2OZuIfBPS5ygWc.f&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3ZhdWx0LnJvb3Qtc3BhY2UuZXUiLCJhdWQiOiJodHRwczovL2Rvd25sb2FkLnJvb3Qtc3BhY2UuZXUiLCJzdWIiOnsicHJvdmlkZXIiOiJWQVVMVCIsInBhdGgiOiI1MDI3MjUzMjIxNzI0ODQ3OTcvdHdpdGNoX3ZvZC84MTA3MzcxODUwOTM3MjAzMTcvMjk2MjA2MTA2MC50aHVtYi5qcGciLCJ2ZXJzaW9uSWQiOiJsLU92US51aUZwUmJ6RGUyT1p1SWZCUFM1eWdXYy5mIiwiZG93bmxvYWROYW1lIjoiaHNtYS13czI2LTI3LWh0bWwtc3R1bmRlLTEwLXhtYXMudGh1bWIuanBnIn0sImV4cCI6MTc5NzY2NzA5NiwiaWF0IjoxNzk3NjIzODk2LCJuYmYiOjE3OTc2MjM4ODZ9.zqacg0mdh_GG7PJYGpwKuyWdzdrqg3vS0k2Yb6aT-JQ",
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "codec_name": "mjpeg",
+            "codec_type": "video"
+          }
+        }
+      ],
+      "filesFetchedAt": "2026-12-18T19:58:16.806Z"
     }
   ]
 }
